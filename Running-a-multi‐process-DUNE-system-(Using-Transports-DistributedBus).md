@@ -32,3 +32,8 @@ Then, on another shell you can start a DUNE simulator and check that they connec
 ![image](https://github.com/zepinto/dune-distributed/assets/1562009/b843e479-1fbd-45db-bb9b-5b01c2537626)
 
 # Know caveats
+1. Be aware that if your task relies on the existence of task (entities) that run remotely on another process, these won't always be available as the server and client DUNE instances will not start (and stop) exactly at the same time. Whenever another DUNE process joins in or disconnects, the local Daemon will load the remote entities and call the **onEntityResolution()** method of all tasks.
+
+2. All DUNE instances have a local Daemon task. This is the task in charge of loading configurations and also mapping local and remote entities. This also means that, when extending DUNE, there will be as many Daemons as running DUNE processes.
+
+3. In the case a remote task as the same name as local task, the remote name will be changed to "Remote <original-name>". E.g. the remote **Daemon** will be called **Remote Daemon**. But notice that on the remote instance, the names will be swapped.
