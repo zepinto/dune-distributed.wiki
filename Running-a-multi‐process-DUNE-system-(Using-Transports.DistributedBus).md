@@ -36,4 +36,4 @@ Then, on another shell you can start a DUNE simulator and check that they connec
 
 2. All DUNE instances have a local Daemon task. This is the task in charge of loading configurations and also mapping local and remote entities. This also means that, when extending DUNE, there will be as many Daemons as running DUNE processes.
 
-3. In the case a remote task as the same name as local task, the remote name will be changed to "Remote <original-name>". E.g. the remote **Daemon** will be called **Remote Daemon**. But notice that on the remote instance, the names will be swapped.
+3. In the case a remote task has the same name as local task, the remote name will be changed to "Remote <original-name>". E.g. the remote **Daemon** will be called **Remote Daemon**. But notice that on the remote instance, the names will be swapped.
