@@ -24,4 +24,11 @@ You can try running that configuration with the following command:
 ./dune -c dune-distributed
 ```
 
+Then, on another shell you can start a DUNE simulator and check that they connect with each other:
+```
+./dune -c lauv-simulator-1 -p Simulation
+```
+
+![image](https://github.com/zepinto/dune-distributed/assets/1562009/b843e479-1fbd-45db-bb9b-5b01c2537626)
+
 # Know caveats
